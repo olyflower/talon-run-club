@@ -1,0 +1,135 @@
+{
+	"nav": {
+		"about": "About us",
+		"schedule": "Schedule",
+		"events": "Events",
+		"contacts": "Contacts"
+	},
+	"hero": {
+		"title": "BECOME THE BEST VERSION OF YOURSELF",
+		"subtitle": "Talon Run Club — your path to strength, endurance, and iron discipline.",
+		"cta": "Start Training",
+		"ctaSecondary": "Learn more"
+	},
+	"about": {
+		"tag": "About us",
+		"title": "Why choose Talon Run Club?",
+		"description": "We help people of all fitness levels become stronger, faster and healthier through professional coaching and a supportive community.",
+
+		"running": {
+			"title": "Running",
+			"text": "Develop speed, technique and confidence with structured training."
+		},
+
+		"strength": {
+			"title": "Strength",
+			"text": "Build functional strength that improves both sport and everyday life."
+		},
+
+		"endurance": {
+			"title": "Endurance",
+			"text": "Increase stamina and prepare for races of any distance."
+		},
+
+		"community": {
+			"title": "Community",
+			"text": "Train with motivated people who inspire each other every day."
+		}
+	},
+	"footer": {
+		"description": "Running Club based in Sveti Vlas. Helping athletes become stronger, faster and healthier.",
+		"copyright": "All rights reserved."
+	},
+	"contacts": {
+		"tag": "Contact",
+		"title": "Ready to Start?",
+		"description": "Whether you're taking your first steps in running or preparing for your next competition, we're here to help.",
+		"button": "Start Training"
+	},
+	"schedule": {
+		"tag": "Schedule",
+		"title": "Weekly Training Plan",
+		"description": "Train consistently, improve every week and become stronger with every session.",
+
+		"meetingPointLabel": "Meeting point",
+
+		"days": [
+			{
+				"day": "Monday",
+				"time": "07:30",
+				"training": "Swimming",
+				"meetingPoint": "Pool"
+			},
+			{
+				"day": "Tuesday",
+				"time": "07:30",
+				"training": "Running Technique",
+				"meetingPoint": "Stadium"
+			},
+			{
+				"day": "Wednesday",
+				"time": "07:00",
+				"training": "Running Technique",
+				"meetingPoint": "Stadium"
+			},
+			{
+				"day": "Thursday",
+				"time": "07:30",
+				"training": "Swimming",
+				"meetingPoint": "Pool"
+			},
+			{
+				"day": "Friday",
+				"time": "07:30",
+				"training": "Running Technique",
+				"meetingPoint": "Stadium"
+			},
+			{
+				"day": "Saturday",
+				"time": "07:30",
+				"training": "Running Technique",
+				"meetingPoint": "Stadium"
+			},
+			{
+				"day": "Sunday",
+				"time": "08:30",
+				"training": "Long Run",
+				"meetingPoint": "Seafront"
+			}
+		]
+	},
+	"events": {
+		"tag": "Events",
+		"title": "Runs & Competitions",
+		"description": "Follow our races, marathons and upcoming competitions.",
+		"statusUpcoming": "Upcoming",
+		"statusCompleted": "Completed",
+
+		"items": [
+			{
+				"title": "Marathon Stara Zagora 2026",
+				"date": "29 March 2026",
+				"status": "Completed",
+				"location": "Stara Zagora",
+				"description": "Running – a way of life",
+				"button": "Learn More"
+			},
+			{
+				"title": "Marathon Varna",
+				"date": "17 May 2026",
+				"status": "Completed",
+				"location": "Varna",
+				"description": "Discover yourself through running",
+				"button": "Learn More"
+			},
+			{
+				"title": "Marathon Burgas",
+				"date": "13 September 2026",
+				"status": "Upcoming",
+				"location": "Burgas",
+				"description": "Burgas Marathon 2026 – Run with the Pulse of Burgas",
+				"button": "Learn More"
+			}
+		]
+	}
+}
